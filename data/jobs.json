@@ -1,6 +1,762 @@
 {
-  "updated_at": null,
-  "total": 0,
-  "jobs": [],
-  "message": "Jobs coming soon"
+  "updated_at": "2026-12-23T22:19:41.058Z",
+  "total": 84,
+  "jobs": [
+    {
+      "title": "Marketing",
+      "company": "Beltways",
+      "location": null,
+      "remote": false,
+      "job_function": "Marketing & Communications",
+      "posted_date": "2026-06-27",
+      "url": "https://www.beltways.com/careers/marketing-intern"
+    },
+    {
+      "title": "Marketing Manager",
+      "company": "Beltways",
+      "location": null,
+      "remote": false,
+      "job_function": "Marketing & Communications",
+      "posted_date": "2026-06-27",
+      "url": "https://www.beltways.com/careers/marketing-manager"
+    },
+    {
+      "title": "Mechanical Engineer",
+      "company": "Beltways",
+      "location": "Hebron, KY, USA",
+      "remote": false,
+      "job_function": null,
+      "posted_date": "2025-08-05",
+      "url": "https://www.beltways.com/careers/mechanical-engineer-intern"
+    },
+    {
+      "title": "Mechanical Engineer III",
+      "company": "Beltways",
+      "location": null,
+      "remote": false,
+      "job_function": "Other Engineering",
+      "posted_date": "2026-06-27",
+      "url": "https://www.beltways.com/careers/mechanical-engineer-iii"
+    },
+    {
+      "title": "Moving Walkway Technician",
+      "company": "Beltways",
+      "location": "Hebron, KY, USA",
+      "remote": false,
+      "job_function": null,
+      "posted_date": "2024-03-04",
+      "url": "https://www.beltways.com/careers/moving-walkway-technician"
+    },
+    {
+      "title": "Product Designer",
+      "company": "Beltways",
+      "location": null,
+      "remote": false,
+      "job_function": "Product; Design",
+      "posted_date": "2026-06-27",
+      "url": "https://www.beltways.com/careers/product-designer-intern"
+    },
+    {
+      "title": "Product Designer III",
+      "company": "Beltways",
+      "location": null,
+      "remote": false,
+      "job_function": "Product; Design",
+      "posted_date": "2026-06-27",
+      "url": "https://www.beltways.com/careers/product-designer-iii"
+    },
+    {
+      "title": "Software Engineer",
+      "company": "Beltways",
+      "location": "Hebron, KY, USA",
+      "remote": false,
+      "job_function": "Software Engineering",
+      "posted_date": "2025-08-05",
+      "url": "https://www.beltways.com/careers/software-engineer-intern"
+    },
+    {
+      "title": "Software Engineer III",
+      "company": "Beltways",
+      "location": null,
+      "remote": false,
+      "job_function": "Software Engineering",
+      "posted_date": "2026-06-27",
+      "url": "https://www.beltways.com/careers/software-engineer-iii"
+    },
+    {
+      "title": "Business Development Representative",
+      "company": "Carefeed",
+      "location": "Cincinnati, OH, USA",
+      "remote": false,
+      "job_function": "Sales & Business Development",
+      "posted_date": "2025-11-11",
+      "url": "https://boards.greenhouse.io/carefeed/jobs/4982696008"
+    },
+    {
+      "title": "EVP, Enterprise Sales (West)",
+      "company": "Carefeed",
+      "location": "Remote",
+      "remote": true,
+      "job_function": "Sales & Business Development",
+      "posted_date": "2026-10-21",
+      "url": "https://boards.greenhouse.io/carefeed/jobs/5459287008"
+    },
+    {
+      "title": "Customer Care Specialist (P&C Licensed)",
+      "company": "Coterie Insurance",
+      "location": "United States; Remote",
+      "remote": true,
+      "job_function": "Customer Service",
+      "posted_date": "2026-11-04",
+      "url": "https://ats.rippling.com/coterie-careers/jobs/3aff2e98-0f76-4db3-8213-136f06c16464"
+    },
+    {
+      "title": "Digital Partner Account Executive",
+      "company": "Coterie Insurance",
+      "location": "United States; Remote",
+      "remote": true,
+      "job_function": "Sales & Business Development",
+      "posted_date": "2026-10-10",
+      "url": "https://ats.rippling.com/coterie-careers/jobs/3b6d88b5-a48b-43ab-a192-e0e63043e59c"
+    },
+    {
+      "title": "Integration Manager",
+      "company": "Coterie Insurance",
+      "location": "United States; Remote",
+      "remote": true,
+      "job_function": null,
+      "posted_date": "2026-12-04",
+      "url": "https://ats.rippling.com/coterie-careers/jobs/3e3f8f77-1c61-4d3f-a206-a39bdae0132c"
+    },
+    {
+      "title": "Partner Development Manager",
+      "company": "Coterie Insurance",
+      "location": "United States; Remote",
+      "remote": true,
+      "job_function": "Sales & Business Development",
+      "posted_date": "2026-11-05",
+      "url": "https://ats.rippling.com/coterie-careers/jobs/1e08a70b-3309-4b7c-936a-b426d3f34dab"
+    },
+    {
+      "title": "Partner Success Manager",
+      "company": "Coterie Insurance",
+      "location": "United States; Remote",
+      "remote": true,
+      "job_function": null,
+      "posted_date": "2026-11-05",
+      "url": "https://ats.rippling.com/coterie-careers/jobs/d64f30e4-dc95-40b0-8b37-199231e323da"
+    },
+    {
+      "title": "Principal Architect",
+      "company": "Coterie Insurance",
+      "location": "United States; Remote",
+      "remote": true,
+      "job_function": "IT",
+      "posted_date": "2026-12-11",
+      "url": "https://ats.rippling.com/coterie-careers/jobs/4ba6ceab-62f9-490e-aa2e-9327fef2c1af"
+    },
+    {
+      "title": "Technology Services Operations Engineer",
+      "company": "Coterie Insurance",
+      "location": "United States; Remote",
+      "remote": true,
+      "job_function": "IT; Operations",
+      "posted_date": "2026-12-23",
+      "url": "https://ats.rippling.com/coterie-careers/jobs/a046153d-c271-4edf-a49d-e5db8e518612"
+    },
+    {
+      "title": "Quality Engineer (Mid-Level)",
+      "company": "DirecFunds.com",
+      "location": "Remote",
+      "remote": true,
+      "job_function": "Quality Assurance",
+      "posted_date": "2025-08-28",
+      "url": "https://about.direcfunds.com/apply-now"
+    },
+    {
+      "title": "Software Engineering Intern (Dashboards & Data Visualization) — Summer 2026",
+      "company": "Ellequate",
+      "location": "Cincinnati, OH, USA",
+      "remote": false,
+      "job_function": "Software Engineering",
+      "posted_date": "2026-01-30",
+      "url": "https://cintrifuse.com/startup-fellows-program/?mc_cid=172886203f&mc_eid=aa591b7073"
+    },
+    {
+      "title": "Automation Technician III, Manufacturing (2nd Shift)",
+      "company": "Enable Injections",
+      "location": "Cincinnati, OH, USA",
+      "remote": false,
+      "job_function": null,
+      "posted_date": "2026-11-05",
+      "url": "https://careers.enableinjections.com/job/Cincinnati-Automation-Technician-III%2C-Manufacturing-%282nd-Shift%29-OH-45241/1447760300/"
+    },
+    {
+      "title": "Automation Technician III, Manufacturing (3rd Shift)",
+      "company": "Enable Injections",
+      "location": "Cincinnati, OH, USA",
+      "remote": false,
+      "job_function": null,
+      "posted_date": "2026-11-05",
+      "url": "https://careers.enableinjections.com/job/Cincinnati-Automation-Technician-III%2C-Manufacturing-%283rd-Shift%29-OH-45241/1447760100/"
+    },
+    {
+      "title": "Director, Manufacturing",
+      "company": "Enable Injections",
+      "location": "Cincinnati, OH, USA",
+      "remote": false,
+      "job_function": null,
+      "posted_date": "2026-11-19",
+      "url": "https://careers.enableinjections.com/job/Cincinnati-Director%2C-Manufacturing-OH-45241/1451775400/"
+    },
+    {
+      "title": "Manager, EH&S",
+      "company": "Enable Injections",
+      "location": "Cincinnati, OH, USA",
+      "remote": false,
+      "job_function": null,
+      "posted_date": "2026-11-21",
+      "url": "https://careers.enableinjections.com/job/Cincinnati-Manager%2C-EH&S-OH-45241/1434073000/"
+    },
+    {
+      "title": "Manager, Training & Development",
+      "company": "Enable Injections",
+      "location": "Cincinnati, OH, USA",
+      "remote": false,
+      "job_function": "Administration",
+      "posted_date": "2026-11-05",
+      "url": "https://careers.enableinjections.com/job/Cincinnati-Manager%2C-Training-&-Development-OH-45241/1436041600/"
+    },
+    {
+      "title": "Manufacturing Assembly Cell Lead, Packaging (2nd Shift)",
+      "company": "Enable Injections",
+      "location": "Cincinnati, OH, USA",
+      "remote": false,
+      "job_function": null,
+      "posted_date": "2026-12-16",
+      "url": "https://careers.enableinjections.com/job/Cincinnati-Manufacturing-Assembly-Cell-Lead%2C-Packaging-%282nd-Shift%29-OH-45241/1458698500/"
+    },
+    {
+      "title": "Production Engineer III, Manufacturing (3rd Shift)",
+      "company": "Enable Injections",
+      "location": "Cincinnati, OH, USA",
+      "remote": false,
+      "job_function": null,
+      "posted_date": "2026-12-08",
+      "url": "https://careers.enableinjections.com/job/Cincinnati-Production-Engineer-III%2C-Manufacturing-%283rd-Shift%29-OH-45241/1456495900/"
+    },
+    {
+      "title": "Production Supervisor, Manufacturing",
+      "company": "Enable Injections",
+      "location": "Cincinnati, OH, USA",
+      "remote": false,
+      "job_function": "People & HR; Operations",
+      "posted_date": "2026-11-04",
+      "url": "https://careers.enableinjections.com/job/Cincinnati-Production-Supervisor%2C-Manufacturing-OH-45241/1447310900/"
+    },
+    {
+      "title": "Production Supervisor, Manufacturing (2nd Shift)",
+      "company": "Enable Injections",
+      "location": "Cincinnati, OH, USA",
+      "remote": false,
+      "job_function": "People & HR; Operations",
+      "posted_date": "2026-12-11",
+      "url": "https://careers.enableinjections.com/job/Cincinnati-Production-Supervisor%2C-Manufacturing-%282nd-Shift%29-OH-45241/1457639400/"
+    },
+    {
+      "title": "Senior Project Engineer, Manufacturing",
+      "company": "Enable Injections",
+      "location": "Cincinnati, OH, USA",
+      "remote": false,
+      "job_function": null,
+      "posted_date": "2026-11-17",
+      "url": "https://careers.enableinjections.com/job/Cincinnati-Senior-Project-Engineer%2C-Manufacturing-OH-45241/1450985200/"
+    },
+    {
+      "title": "Senior Supervisor, Packaging Operations",
+      "company": "Enable Injections",
+      "location": "Cincinnati, OH, USA",
+      "remote": false,
+      "job_function": "People & HR; Operations",
+      "posted_date": "2026-11-05",
+      "url": "https://careers.enableinjections.com/job/Cincinnati-Senior-Supervisor%2C-Packaging-Operations-OH-45241/1447313500/"
+    },
+    {
+      "title": "Staff Controls Engineer",
+      "company": "Enable Injections",
+      "location": "Cincinnati, OH, USA",
+      "remote": false,
+      "job_function": "Software Engineering",
+      "posted_date": "2026-09-16",
+      "url": "https://careers.enableinjections.com/job/Cincinnati-Staff-Controls-Engineer-OH-45241/1430182900/"
+    },
+    {
+      "title": "Staff Engineer, Manufacturing",
+      "company": "Enable Injections",
+      "location": "Cincinnati, OH, USA",
+      "remote": false,
+      "job_function": null,
+      "posted_date": "2026-11-05",
+      "url": "https://careers.enableinjections.com/job/Cincinnati-Staff-Engineer%2C-Manufacturing-OH-45241/1447759800/"
+    },
+    {
+      "title": "Data Scientist, Analytics Data Modeling",
+      "company": "FinOpsly",
+      "location": "Bengaluru, Karnataka, India",
+      "remote": false,
+      "job_function": "Data Science",
+      "posted_date": "2026-12-21",
+      "url": "https://finopsly.com/careers/data-scientist-analytics-data-modeling"
+    },
+    {
+      "title": "FinOps Engineer (SME), Cloud, AI and SaaS governance",
+      "company": "FinOpsly",
+      "location": "Bengaluru, Karnataka, India",
+      "remote": false,
+      "job_function": "Software Engineering; Data Science",
+      "posted_date": "2026-12-21",
+      "url": "https://finopsly.com/careers/finops-engineer-sme-cloud-ai-saas-governance"
+    },
+    {
+      "title": "Senior Software Engineer",
+      "company": "Flamel.ai",
+      "location": null,
+      "remote": false,
+      "job_function": "Software Engineering",
+      "posted_date": "2026-10-08",
+      "url": "https://careers.flamel.ai/careers/senior-software-engineer"
+    },
+    {
+      "title": "Account Executive",
+      "company": "Kernel",
+      "location": "San Francisco, CA, USA; New York, NY, USA",
+      "remote": false,
+      "job_function": "Sales & Business Development",
+      "posted_date": "2026-09-12",
+      "url": "https://jobs.ashbyhq.com/usekernel/eefe949b-7bd6-4983-b21e-d8549c46c0ce"
+    },
+    {
+      "title": "Brand Marketer",
+      "company": "Kernel",
+      "location": "San Francisco, CA, USA; New York, NY, USA",
+      "remote": false,
+      "job_function": "Marketing & Communications",
+      "posted_date": "2026-11-17",
+      "url": "https://jobs.ashbyhq.com/usekernel/8c59c908-470e-4142-ac4f-51f7fd87bb4b"
+    },
+    {
+      "title": "Browser Engineer",
+      "company": "Kernel",
+      "location": "San Francisco, CA, USA; Cincinnati, OH, USA; New York, NY, USA; Seattle, WA, USA",
+      "remote": false,
+      "job_function": "Software Engineering",
+      "posted_date": "2026-08-14",
+      "url": "https://jobs.ashbyhq.com/usekernel/2867232b-94ba-4785-bac9-acfc705bc52d"
+    },
+    {
+      "title": "Customer Engineer",
+      "company": "Kernel",
+      "location": "San Francisco, CA, USA; Cincinnati, OH, USA; New York, NY, USA",
+      "remote": false,
+      "job_function": "Software Engineering; Customer Service",
+      "posted_date": "2026-06-10",
+      "url": "https://jobs.ashbyhq.com/usekernel/0037db55-6184-4aae-b018-50586c977903"
+    },
+    {
+      "title": "Design Engineer",
+      "company": "Kernel",
+      "location": "San Francisco, CA, USA",
+      "remote": false,
+      "job_function": "Software Engineering; Design",
+      "posted_date": "2026-11-21",
+      "url": "https://jobs.ashbyhq.com/usekernel/3e7d4b2f-5a81-4c05-9750-34a69201ba5d"
+    },
+    {
+      "title": "Developer Relations",
+      "company": "Kernel",
+      "location": "San Francisco, CA, USA; New York, NY, USA",
+      "remote": false,
+      "job_function": "Software Engineering",
+      "posted_date": "2026-06-10",
+      "url": "https://jobs.ashbyhq.com/usekernel/b6fa4e1c-ec90-441e-afa1-1abd70ef4700"
+    },
+    {
+      "title": "Field Marketer",
+      "company": "Kernel",
+      "location": "San Francisco, CA, USA",
+      "remote": false,
+      "job_function": "Marketing & Communications",
+      "posted_date": "2026-11-14",
+      "url": "https://jobs.ashbyhq.com/usekernel/e8164caa-15b0-4689-b65e-77ed21fab674"
+    },
+    {
+      "title": "Founding Recruiter",
+      "company": "Kernel",
+      "location": "San Francisco, CA, USA; Cincinnati, OH, USA; New York, NY, USA; Seattle, WA, USA",
+      "remote": false,
+      "job_function": "People & HR",
+      "posted_date": "2026-11-19",
+      "url": "https://jobs.ashbyhq.com/usekernel/0ddcfd31-49b2-4429-bad5-2add68c5c2e8"
+    },
+    {
+      "title": "Growth Engineer",
+      "company": "Kernel",
+      "location": "San Francisco, CA, USA; Cincinnati, OH, USA; New York, NY, USA",
+      "remote": false,
+      "job_function": "Sales & Business Development",
+      "posted_date": "2026-11-18",
+      "url": "https://jobs.ashbyhq.com/usekernel/581d4af2-f0d3-4198-8a57-925c227a9546"
+    },
+    {
+      "title": "Growth Marketer",
+      "company": "Kernel",
+      "location": "San Francisco, CA, USA",
+      "remote": false,
+      "job_function": "Marketing & Communications; Sales & Business Development",
+      "posted_date": "2026-11-14",
+      "url": "https://jobs.ashbyhq.com/usekernel/5554a2fb-90ea-4470-84ba-2e7ce9c18ae0"
+    },
+    {
+      "title": "Infrastructure Engineer",
+      "company": "Kernel",
+      "location": "San Francisco, CA, USA; Cincinnati, OH, USA; New York, NY, USA; Seattle, WA, USA",
+      "remote": false,
+      "job_function": "Other Engineering",
+      "posted_date": "2026-06-10",
+      "url": "https://jobs.ashbyhq.com/usekernel/a4b11f7d-c748-4af7-9682-77f7ff297a9b"
+    },
+    {
+      "title": "Partnerships",
+      "company": "Kernel",
+      "location": "San Francisco, CA, USA",
+      "remote": false,
+      "job_function": "Software Engineering; Sales & Business Development",
+      "posted_date": "2026-11-14",
+      "url": "https://jobs.ashbyhq.com/usekernel/39795500-85e7-4b80-83c0-01e2a86804ed"
+    },
+    {
+      "title": "Product Engineer",
+      "company": "Kernel",
+      "location": "San Francisco, CA, USA; Cincinnati, OH, USA; New York, NY, USA; Seattle, WA, USA",
+      "remote": false,
+      "job_function": "Product",
+      "posted_date": "2026-06-10",
+      "url": "https://jobs.ashbyhq.com/usekernel/de8e7bf8-9ce7-4c4f-9d25-a9ceb831f4b1"
+    },
+    {
+      "title": "Product Manager",
+      "company": "Kernel",
+      "location": "San Francisco, CA, USA",
+      "remote": false,
+      "job_function": "Product",
+      "posted_date": "2026-11-06",
+      "url": "https://jobs.ashbyhq.com/usekernel/bfe58719-6d39-4f54-9664-9befa0c81f85"
+    },
+    {
+      "title": "Security Software Engineer",
+      "company": "Kernel",
+      "location": "San Francisco, CA, USA; Cincinnati, OH, USA; New York, NY, USA; Seattle, WA, USA",
+      "remote": false,
+      "job_function": "Software Engineering",
+      "posted_date": "2026-11-20",
+      "url": "https://jobs.ashbyhq.com/usekernel/c6af4d7f-7df9-4eec-afe4-fa2639534bf2"
+    },
+    {
+      "title": "Solutions Engineer",
+      "company": "Kernel",
+      "location": "San Francisco, CA, USA; Cincinnati, OH, USA; New York, NY, USA",
+      "remote": false,
+      "job_function": null,
+      "posted_date": "2026-06-10",
+      "url": "https://jobs.ashbyhq.com/usekernel/fa10ef43-2df3-41ff-83ff-2f793117ccf7"
+    },
+    {
+      "title": "Technical Content Engineer",
+      "company": "Kernel",
+      "location": "San Francisco, CA, USA; New York, NY, USA",
+      "remote": false,
+      "job_function": "IT",
+      "posted_date": "2026-11-18",
+      "url": "https://jobs.ashbyhq.com/usekernel/bc510f08-013c-49cb-8399-125b77ebc071"
+    },
+    {
+      "title": "Virtual Hepatologist",
+      "company": "LiverRight",
+      "location": null,
+      "remote": false,
+      "job_function": null,
+      "posted_date": "2026-08-19",
+      "url": "https://liverright.com/jobs#virtual-hepatologist-0d16cf2d"
+    },
+    {
+      "title": "Virtual Hepatology Nurse Practitioner (NP) or Physician Assistant (PA)",
+      "company": "LiverRight",
+      "location": "Cincinnati, OH, USA; Remote",
+      "remote": true,
+      "job_function": null,
+      "posted_date": "2026-08-19",
+      "url": "https://liverright.com/jobs#virtual-hepatology-nurse-practitioner-np-or-physician-assist-f6b6bfb6"
+    },
+    {
+      "title": "Community Operator (Project-Based Role)",
+      "company": "LunchTable",
+      "location": "North Carolina, USA",
+      "remote": false,
+      "job_function": null,
+      "posted_date": "2026-03-22",
+      "url": "https://lunchtable.ai/careers#ef445ea0-e84e-4042-9555-99fac05b9c2a"
+    },
+    {
+      "title": "Corporate Account Executive",
+      "company": "Lyceum A.I.",
+      "location": "Toronto, ON, Canada",
+      "remote": false,
+      "job_function": "Sales & Business Development",
+      "posted_date": "2026-07-24",
+      "url": "https://jobs.gem.com/perceptyx/am9icG9zdDpRV0YbepQBLYNiucCnkj7Q"
+    },
+    {
+      "title": "Email Marketing Manager",
+      "company": "Lyceum A.I.",
+      "location": "United States; Canada; Remote",
+      "remote": true,
+      "job_function": "Marketing & Communications",
+      "posted_date": "2026-12-18",
+      "url": "https://jobs.gem.com/perceptyx/am9icG9zdDpZ37JsDuCEyE9qf0QWNII9"
+    },
+    {
+      "title": "Enterprise Sales Development Representative ( EMEA)",
+      "company": "Lyceum A.I.",
+      "location": "Remote; United Kingdom; London, UK",
+      "remote": true,
+      "job_function": "Sales & Business Development",
+      "posted_date": "2026-07-03",
+      "url": "https://jobs.gem.com/perceptyx/am9icG9zdDp7T7bhfKQYlvwELkp8mBN2"
+    },
+    {
+      "title": "Enterprise Sales Development Representative (US/Canada)",
+      "company": "Lyceum A.I.",
+      "location": "United States; Remote; Toronto, OH, USA",
+      "remote": true,
+      "job_function": "Sales & Business Development",
+      "posted_date": "2026-10-27",
+      "url": "https://jobs.gem.com/perceptyx/am9icG9zdDp4VKws6vMRqsqE_xQnrNNA"
+    },
+    {
+      "title": "Senior Software Developer - Core Platform",
+      "company": "Lyceum A.I.",
+      "location": "Toronto, ON, Canada",
+      "remote": false,
+      "job_function": "Software Engineering",
+      "posted_date": "2026-08-31",
+      "url": "https://jobs.gem.com/perceptyx/am9icG9zdDodGHzScd9ndqfX6-2edPp1"
+    },
+    {
+      "title": "Strategic Account Manager",
+      "company": "Lyceum A.I.",
+      "location": "United States; Remote",
+      "remote": true,
+      "job_function": "Sales & Business Development",
+      "posted_date": "2026-12-16",
+      "url": "https://jobs.gem.com/perceptyx/am9icG9zdDrh7HMIZGFRv0n8FzD7hr1_"
+    },
+    {
+      "title": "Chief Technology Officer",
+      "company": "Narratize",
+      "location": null,
+      "remote": false,
+      "job_function": "Software Engineering; IT",
+      "posted_date": "2026-11-06",
+      "url": "https://narratize.com/careers/chief-technology-officer"
+    },
+    {
+      "title": "Account Manager",
+      "company": "Next Signal",
+      "location": "Remote",
+      "remote": true,
+      "job_function": "Sales & Business Development",
+      "posted_date": "2026-06-30",
+      "url": "https://nextsignal.io/careers/account-manager"
+    },
+    {
+      "title": "Cloud Networking Engineer",
+      "company": "Next Signal",
+      "location": "Remote",
+      "remote": true,
+      "job_function": null,
+      "posted_date": "2026-06-30",
+      "url": "https://nextsignal.io/careers/cloud-networking-engineer"
+    },
+    {
+      "title": "Full-Stack Engineer",
+      "company": "Next Signal",
+      "location": "Remote",
+      "remote": true,
+      "job_function": "Software Engineering",
+      "posted_date": "2026-06-30",
+      "url": "https://nextsignal.io/careers/full-stack-engineer"
+    },
+    {
+      "title": "Social Media Manager",
+      "company": "Next Signal",
+      "location": "Remote",
+      "remote": true,
+      "job_function": "Marketing & Communications",
+      "posted_date": "2026-06-30",
+      "url": "https://nextsignal.io/careers/social-media-manager"
+    },
+    {
+      "title": "Customer Success & Growth Specialist",
+      "company": "Payload",
+      "location": null,
+      "remote": false,
+      "job_function": "Sales & Business Development; Customer Service",
+      "posted_date": "2026-09-05",
+      "url": "https://payload.co/jobs/customer-success--growth-specialist"
+    },
+    {
+      "title": "Data Science/ML Engineer",
+      "company": "Payload",
+      "location": null,
+      "remote": null,
+      "job_function": "Software Engineering; Data Science",
+      "posted_date": "2023-02-06",
+      "url": "https://payload.co/jobs/data-scientist"
+    },
+    {
+      "title": "Senior Full-stack Engineer",
+      "company": "Payload",
+      "location": null,
+      "remote": null,
+      "job_function": "Software Engineering",
+      "posted_date": "2023-02-06",
+      "url": "https://payload.co/jobs/senior-fullstack-engineer"
+    },
+    {
+      "title": "UI/UX Designer",
+      "company": "Payload",
+      "location": null,
+      "remote": null,
+      "job_function": "Design",
+      "posted_date": "2023-02-06",
+      "url": "https://payload.co/jobs/ui-ux-designer"
+    },
+    {
+      "title": "Technical Growth Marketing Manager",
+      "company": "Pieces",
+      "location": "Remote",
+      "remote": true,
+      "job_function": "Marketing & Communications; IT; Sales & Business Development",
+      "posted_date": "2025-12-09",
+      "url": "https://jobs.gusto.com/postings/pieces-for-developers-technical-growth-marketing-manager-a158b80b-416a-4eb2-9faa-edc3d686f545"
+    },
+    {
+      "title": "Senior Fullstack (VueJS/Golang) Engineer",
+      "company": "Serif Health",
+      "location": "United States; Remote",
+      "remote": true,
+      "job_function": "Software Engineering",
+      "posted_date": "2026-06-02",
+      "url": "https://www.ycombinator.com/companies/serif-health/jobs/wzbNxeM-senior-fullstack-vuejs-golang-engineer"
+    },
+    {
+      "title": "Account Executive",
+      "company": "Soundtrace",
+      "location": "Loveland, OH, USA",
+      "remote": false,
+      "job_function": "Sales & Business Development",
+      "posted_date": "2026-08-07",
+      "url": "https://www.soundtrace.com/careers/account-executive"
+    },
+    {
+      "title": "Audiologist",
+      "company": "Soundtrace",
+      "location": "United States; Remote",
+      "remote": true,
+      "job_function": null,
+      "posted_date": "2026-08-07",
+      "url": "https://www.soundtrace.com/careers/audiologist"
+    },
+    {
+      "title": "Business Development Representative",
+      "company": "Soundtrace",
+      "location": "Cincinnati, OH, USA",
+      "remote": false,
+      "job_function": "Sales & Business Development",
+      "posted_date": "2026-08-07",
+      "url": "https://www.soundtrace.com/careers/business-development-representative"
+    },
+    {
+      "title": "Client Success Associate",
+      "company": "Soundtrace",
+      "location": "Cincinnati, OH, USA",
+      "remote": false,
+      "job_function": "Customer Service",
+      "posted_date": "2026-08-07",
+      "url": "https://www.soundtrace.com/careers/client-success-associate"
+    },
+    {
+      "title": "Senior Software Engineer",
+      "company": "Soundtrace",
+      "location": "Ohio, USA; Cincinnati, OH, USA; Remote",
+      "remote": true,
+      "job_function": "Software Engineering",
+      "posted_date": "2026-08-07",
+      "url": "https://www.soundtrace.com/careers/senior-software-engineer"
+    },
+    {
+      "title": "Software Engineer",
+      "company": "Soundtrace",
+      "location": "Ohio, USA; Cincinnati, OH, USA; Remote",
+      "remote": true,
+      "job_function": "Software Engineering",
+      "posted_date": "2026-08-07",
+      "url": "https://www.soundtrace.com/careers/software-engineer"
+    },
+    {
+      "title": "General Application: Spatial",
+      "company": "Spatial.ai",
+      "location": null,
+      "remote": null,
+      "job_function": null,
+      "posted_date": "2021-06-17",
+      "url": "https://jobs.cintrifuse.com/companies/spatial-ai/jobs/5262316-general-application-spatial"
+    },
+    {
+      "title": "Apparel Graphic Designer",
+      "company": "Sprints Athletic Apparel",
+      "location": "Austin, TX, USA",
+      "remote": false,
+      "job_function": "Software Engineering; Design",
+      "posted_date": "2026-12-14",
+      "url": "https://www.linkedin.com/jobs/view/apparel-graphic-designer-at-sprints-athletic-apparel-4495727540"
+    },
+    {
+      "title": "Ecommerce Marketing Associate",
+      "company": "Sprints Athletic Apparel",
+      "location": "Austin, TX, USA",
+      "remote": false,
+      "job_function": "Marketing & Communications",
+      "posted_date": "2026-12-18",
+      "url": "https://www.linkedin.com/jobs/view/ecommerce-marketing-associate-at-sprints-athletic-apparel-4500335658"
+    },
+    {
+      "title": "Ministry Account Executive",
+      "company": "StreamSpot",
+      "location": "Remote",
+      "remote": true,
+      "job_function": "Sales & Business Development",
+      "posted_date": "2026-04-26",
+      "url": "https://boards.greenhouse.io/subsplash/jobs/8523482002"
+    },
+    {
+      "title": "Sales Development Representative",
+      "company": "StreamSpot",
+      "location": "Remote",
+      "remote": true,
+      "job_function": "Sales & Business Development",
+      "posted_date": "2025-12-11",
+      "url": "https://boards.greenhouse.io/subsplash/jobs/8332060002"
+    }
+  ]
 }
