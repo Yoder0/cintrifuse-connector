@@ -20,7 +20,7 @@ An MCP connector (Streamable HTTP, no sign-in) serves `data/jobs.json` to AI too
 
 Two read-only tools:
 
-- `search_jobs`: every input optional: `query` (any word matching title, company, location or function), `company`, `location`, `remote` (true/false), `job_function`, `limit` (default 20, max 50). Returns `updated_at`, `total` (all matches) and `jobs`. Before the first data pull it returns an empty list and "Jobs coming soon".
+- `search_jobs`: every input optional: `query` (keywords; any keyword starting a word in title, company, location or function, best matches first), `company`, `location`, `remote` (true/false), `job_function`, `limit` (default 20, max 50). Returns `updated_at`, `total` (all matches) and `jobs`. Before the first data pull it returns an empty list and "Jobs coming soon".
 - `list_filters`: the job functions and locations in use, the number of jobs, and `updated_at`.
 
 The code: `api/mcp.js` (the endpoint, built with Vercel's `mcp-handler`) and `lib/jobs.mjs` (the search, no dependencies). The server reads the data file bundled at deploy, so each daily data commit needs a redeploy to show new jobs.

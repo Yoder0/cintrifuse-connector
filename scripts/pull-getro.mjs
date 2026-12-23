@@ -1,7 +1,7 @@
 // Pulls open jobs from the Getro job board API into data/jobs.json.
 // Only two read endpoints are ever called: GET /networks and GET /networks/:id/jobs.
 // API docs: https://developers.getro.com (Networks > Get all networks, Jobs > Search jobs)
-import { writeFileSync, renameSync } from "node:fs";
+import { readFileSync, writeFileSync, renameSync } from "node:fs";
 import { fileURLToPath, pathToFileURL } from "node:url";
 
 const OUT = fileURLToPath(new URL("../data/jobs.json", import.meta.url));
@@ -9,6 +9,7 @@ const PER_PAGE = 100; // docs: per_page should not be bigger than 100
 const GAP_MS = 2100; // docs: 30 requests a minute, so at most one request every 2 seconds
 const MAX_PAGES = 50; // shortcut: stops at 5,000 jobs, raise if the board ever grows past that
 const TEXT_MAX = 500;
+const BASE = "https://api.getro.com/v2"; // fixed on purpose: the key must never be sent to any other host
 
 const ENTITIES = { amp: "&", lt: "<", gt: ">", quot: '"', apos: "'", nbsp: " ", "#39": "'" };
 
@@ -74,19 +75,30 @@ function makeGet(base, apiKey) {
   };
 }
 
+// The id goes into the request path, so it must be digits only: anything else could point the pull at another endpoint.
+export function numericId(value, source) {
+  const id = String(value ?? "").trim();
+  if (!/^\d+$/.test(id)) throw new Error(`${source} must be a number`);
+  return id;
+}
+
+// Refuse an empty or sharply smaller pull, so a Getro hiccup never wipes the board.
+// shortcut: a real drop of more than half needs data/jobs.json edited by hand once; add an override if that ever happens.
+export function checkCount(count, previous) {
+  if (count === 0) throw new Error("Getro returned no jobs");
+  if (count < previous / 2) throw new Error(`Getro returned ${count} jobs, under half of the ${previous} in the file`);
+}
+
 async function networkId(get) {
   const override = process.env.GETRO_NETWORK_ID?.trim();
-  if (override) {
-    if (!/^\d+$/.test(override)) throw new Error("GETRO_NETWORK_ID must be a number");
-    return override;
-  }
+  if (override) return numericId(override, "GETRO_NETWORK_ID");
   const items = (await get("/networks"))?.items;
   if (!Array.isArray(items) || items.length === 0) throw new Error("no network returned by /networks");
   if (items.length > 1) {
-    const names = items.map((n) => `${n.id} ${clean(n.name)}`).join(", ");
+    const names = items.map((n) => `${clean(n.id)} ${clean(n.name)}`).join(", ");
     throw new Error(`more than one network (${names}); set GETRO_NETWORK_ID`);
   }
-  return String(items[0].id);
+  return numericId(items[0].id, "the network id from /networks");
 }
 
 async function main() {
@@ -95,7 +107,7 @@ async function main() {
     console.log("No GETRO_API_KEY yet, skipping the Getro pull. data/jobs.json is left as it is.");
     return;
   }
-  const get = makeGet(process.env.GETRO_API_BASE?.trim() || "https://api.getro.com/v2", apiKey);
+  const get = makeGet(BASE, apiKey);
   const id = await networkId(get);
 
   const jobs = [];
@@ -108,9 +120,13 @@ async function main() {
     if (body.items.length < PER_PAGE || (Number.isFinite(total) && jobs.length >= total)) break;
     if (page === MAX_PAGES) throw new Error(`stopped at ${MAX_PAGES} pages; raise MAX_PAGES`);
   }
-  if (Number.isFinite(total) && jobs.length !== total) {
-    throw new Error(`got ${jobs.length} jobs but the API reports ${total}`);
-  }
+  if (!Number.isFinite(total)) throw new Error("the API reported no total, so a complete pull cannot be confirmed");
+  if (jobs.length !== total) throw new Error(`got ${jobs.length} jobs but the API reports ${total}`);
+  let previous = 0;
+  try {
+    previous = JSON.parse(readFileSync(OUT, "utf8")).jobs.length;
+  } catch {} // no readable old file: nothing to protect
+  checkCount(jobs.length, previous);
 
   sortJobs(jobs);
   const out = { updated_at: new Date().toISOString(), total: jobs.length, jobs };

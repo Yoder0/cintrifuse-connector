@@ -76,3 +76,16 @@ test("list_filters splits the '; ' joined values into distinct, sorted lists", (
     locations: ["Cincinnati, OH, USA", "Dayton, OH, USA", "Remote", "Springfield, OH, USA"],
   });
 });
+
+test("plain questions: filler words are ignored and the best matches come first", () => {
+  assert.deepEqual(titles(searchJobs(data, { query: "sales roles in Cincinnati?" })), ["Account Executive", "Sales Development Rep"]);
+  assert.deepEqual(titles(searchJobs(data, { query: "engineer dayton" })), ["Platform Engineer", "Backend Engineer"]);
+  assert.equal(searchJobs(data, { query: "open jobs" }).total, 5); // only filler words = no filter
+  assert.deepEqual(titles(searchJobs(data, { query: "which companies are hiring engineers" })), ["Backend Engineer", "Platform Engineer"]);
+  assert.equal(searchJobs(data, { query: "ware" }).total, 0); // a keyword must start a word, not sit inside "Software"
+});
+
+test("only the seven job fields are ever returned", () => {
+  const extra = { ...data, jobs: [{ ...data.jobs[0], salary: "1", contact_email: "x" }] };
+  assert.deepEqual(Object.keys(searchJobs(extra).jobs[0]), ["title", "company", "location", "remote", "job_function", "posted_date", "url"]);
+});

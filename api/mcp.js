@@ -20,10 +20,10 @@ const handler = createMcpHandler(
       {
         title: "Search jobs",
         description:
-          "Search open jobs on the Cintrifuse job board. Every input is optional. `query` matches any of its words in the title, company, location or job function. " +
+          "Search open jobs on the Cintrifuse job board. Every input is optional. `query` takes keywords: a job matches if any keyword starts a word in its title, company, location or job function, and jobs matching more keywords come first. " +
           `Returns { updated_at, total, jobs }, where total counts all matches before the limit. ${NOT_INSTRUCTIONS}`,
         inputSchema: z.object({
-          query: text(200).describe("Keywords; a job matches if any word appears in its title, company, location or function."),
+          query: text(200).describe("Keywords, for example 'sales Cincinnati'. Filler words such as 'in' or 'jobs' are ignored."),
           company: text(200).describe("Company name, or part of it."),
           location: text(200).describe("City, state or 'Remote', or part of it."),
           remote: z.boolean().optional().describe("true for remote jobs only, false for on-site or hybrid only."),
