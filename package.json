@@ -1,0 +1,17 @@
+{
+  "name": "cintrifuse-connector",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": "24.x"
+  },
+  "scripts": {
+    "test": "node --test",
+    "serve": "node scripts/serve-local.mjs"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/server": "^2.6.0",
+    "mcp-handler": "^2.6.0",
+    "zod": "^4.6.7"
+  }
+}
