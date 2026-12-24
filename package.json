@@ -10,6 +10,8 @@
     "serve": "node scripts/serve-local.mjs"
   },
   "dependencies": {
+    "@clerk/backend": "^3.41.0",
+    "@clerk/mcp-tools": "^1.2.1",
     "@modelcontextprotocol/server": "^2.6.0",
     "mcp-handler": "^2.6.0",
     "zod": "^4.6.7"

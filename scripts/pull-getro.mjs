@@ -3,28 +3,14 @@
 // API docs: https://developers.getro.com (Networks > Get all networks, Jobs > Search jobs)
 import { readFileSync, writeFileSync, renameSync } from "node:fs";
 import { fileURLToPath, pathToFileURL } from "node:url";
+import { GETRO_BASE, clean, numericId } from "../lib/getro.mjs";
+
+export { clean, numericId }; // kept importable from here for the tests
 
 const OUT = fileURLToPath(new URL("../data/jobs.json", import.meta.url));
 const PER_PAGE = 100; // docs: per_page should not be bigger than 100
 const GAP_MS = 2100; // docs: 30 requests a minute, so at most one request every 2 seconds
 const MAX_PAGES = 50; // shortcut: stops at 5,000 jobs, raise if the board ever grows past that
-const TEXT_MAX = 500;
-const BASE = "https://api.getro.com/v2"; // fixed on purpose: the key must never be sent to any other host
-
-const ENTITIES = { amp: "&", lt: "<", gt: ">", quot: '"', apos: "'", nbsp: " ", "#39": "'" };
-
-// Strip HTML tags, decode the common entities, collapse whitespace, cap at 500 characters.
-export function clean(value) {
-  if (value == null) return null;
-  const text = String(value)
-    .replace(/<[^>]*>/g, " ")
-    .replace(/&(amp|lt|gt|quot|apos|nbsp|#39);/g, (_, e) => ENTITIES[e])
-    .replace(/<[^>]*>/g, " ") // again, in case decoding made a tag
-    .replace(/\s+/g, " ")
-    .trim();
-  return text ? text.slice(0, TEXT_MAX) : null;
-}
-
 // Keep only an http(s) link of reasonable length; anything else becomes null.
 export function cleanUrl(value) {
   try {
@@ -75,13 +61,6 @@ function makeGet(base, apiKey) {
   };
 }
 
-// The id goes into the request path, so it must be digits only: anything else could point the pull at another endpoint.
-export function numericId(value, source) {
-  const id = String(value ?? "").trim();
-  if (!/^\d+$/.test(id)) throw new Error(`${source} must be a number`);
-  return id;
-}
-
 // Refuse an empty or sharply smaller pull, so a Getro hiccup never wipes the board.
 // shortcut: a real drop of more than half needs data/jobs.json edited by hand once; add an override if that ever happens.
 export function checkCount(count, previous) {
@@ -107,7 +86,7 @@ async function main() {
     console.log("No GETRO_API_KEY yet, skipping the Getro pull. data/jobs.json is left as it is.");
     return;
   }
-  const get = makeGet(BASE, apiKey);
+  const get = makeGet(GETRO_BASE, apiKey);
   const id = await networkId(get);
 
   const jobs = [];

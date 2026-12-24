@@ -2,5 +2,8 @@
   "$schema": "https://openapi.vercel.sh/vercel.json",
   "functions": {
     "api/mcp.js": { "includeFiles": "data/**", "maxDuration": 30 }
-  }
+  },
+  "rewrites": [
+    { "source": "/.well-known/oauth-protected-resource/api/mcp", "destination": "/api/mcp?oauth_metadata=1" }
+  ]
 }
