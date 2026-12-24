@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-23T22:23:32.183Z",
-  "total": 84,
+  "updated_at": "2026-12-24T11:03:31.638Z",
+  "total": 85,
   "jobs": [
     {
       "title": "Marketing",
@@ -325,6 +325,15 @@
       "job_function": "Software Engineering",
       "posted_date": "2026-10-08",
       "url": "https://careers.flamel.ai/careers/senior-software-engineer"
+    },
+    {
+      "title": "Property Claims Operations Manager",
+      "company": "HOMEE",
+      "location": "Tampa, FL, USA; Remote",
+      "remote": true,
+      "job_function": "Operations",
+      "posted_date": "2026-12-24",
+      "url": "https://jobs.gusto.com/postings/homee-inc-property-claims-operations-manager-47840b4b-ab91-4d4e-a01b-a100c4c4627d"
     },
     {
       "title": "Account Executive",
