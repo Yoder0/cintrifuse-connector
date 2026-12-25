@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T11:03:31.638Z",
+  "updated_at": "2026-12-25T11:03:05.524Z",
   "total": 85,
   "jobs": [
     {
@@ -235,6 +235,15 @@
       "job_function": null,
       "posted_date": "2026-12-16",
       "url": "https://careers.enableinjections.com/job/Cincinnati-Manufacturing-Assembly-Cell-Lead%2C-Packaging-%282nd-Shift%29-OH-45241/1458698500/"
+    },
+    {
+      "title": "Manufacturing Assembly Technician",
+      "company": "Enable Injections",
+      "location": "Cincinnati, OH, USA",
+      "remote": false,
+      "job_function": null,
+      "posted_date": "2026-12-24",
+      "url": "https://careers.enableinjections.com/job/Cincinnati-Manufacturing-Assembly-Technician-OH-45241/1461077600/"
     },
     {
       "title": "Production Engineer III, Manufacturing (3rd Shift)",
@@ -532,15 +541,6 @@
       "job_function": "Marketing & Communications",
       "posted_date": "2026-12-18",
       "url": "https://jobs.gem.com/perceptyx/am9icG9zdDpZ37JsDuCEyE9qf0QWNII9"
-    },
-    {
-      "title": "Enterprise Sales Development Representative ( EMEA)",
-      "company": "Lyceum A.I.",
-      "location": "Remote; United Kingdom; London, UK",
-      "remote": true,
-      "job_function": "Sales & Business Development",
-      "posted_date": "2026-07-03",
-      "url": "https://jobs.gem.com/perceptyx/am9icG9zdDp7T7bhfKQYlvwELkp8mBN2"
     },
     {
       "title": "Enterprise Sales Development Representative (US/Canada)",
