@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T11:03:05.524Z",
+  "updated_at": "2026-12-26T11:03:04.608Z",
   "total": 85,
   "jobs": [
     {
@@ -167,8 +167,8 @@
     {
       "title": "Quality Engineer (Mid-Level)",
       "company": "DirecFunds.com",
-      "location": "Remote",
-      "remote": true,
+      "location": null,
+      "remote": null,
       "job_function": "Quality Assurance",
       "posted_date": "2025-08-28",
       "url": "https://about.direcfunds.com/apply-now"
