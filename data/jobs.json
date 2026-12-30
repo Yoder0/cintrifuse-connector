@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-29T11:03:24.705Z",
-  "total": 85,
+  "updated_at": "2026-12-30T11:03:11.268Z",
+  "total": 86,
   "jobs": [
     {
       "title": "Marketing",
@@ -748,6 +748,15 @@
       "job_function": "Marketing & Communications",
       "posted_date": "2026-12-18",
       "url": "https://www.linkedin.com/jobs/view/ecommerce-marketing-associate-at-sprints-athletic-apparel-4500335658"
+    },
+    {
+      "title": "Videographer & Editor",
+      "company": "Sprints Athletic Apparel",
+      "location": "Austin, TX, USA",
+      "remote": false,
+      "job_function": "Marketing & Communications",
+      "posted_date": "2026-12-29",
+      "url": "https://www.linkedin.com/jobs/view/videographer-editor-at-sprints-athletic-apparel-4505022159"
     },
     {
       "title": "Ministry Account Executive",
