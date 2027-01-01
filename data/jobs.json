@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-31T11:03:11.569Z",
-  "total": 85,
+  "updated_at": "2027-01-01T11:03:32.232Z",
+  "total": 83,
   "jobs": [
     {
       "title": "Marketing",
@@ -487,24 +487,6 @@
       "job_function": "IT",
       "posted_date": "2026-11-18",
       "url": "https://jobs.ashbyhq.com/usekernel/bc510f08-013c-49cb-8399-125b77ebc071"
-    },
-    {
-      "title": "Virtual Hepatologist",
-      "company": "LiverRight",
-      "location": null,
-      "remote": false,
-      "job_function": null,
-      "posted_date": "2026-08-19",
-      "url": "https://liverright.com/jobs#virtual-hepatologist-0d16cf2d"
-    },
-    {
-      "title": "Virtual Hepatology Nurse Practitioner (NP) or Physician Assistant (PA)",
-      "company": "LiverRight",
-      "location": "Cincinnati, OH, USA; Remote",
-      "remote": true,
-      "job_function": null,
-      "posted_date": "2026-08-19",
-      "url": "https://liverright.com/jobs#virtual-hepatology-nurse-practitioner-np-or-physician-assist-f6b6bfb6"
     },
     {
       "title": "Community Operator (Project-Based Role)",
